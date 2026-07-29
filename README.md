@@ -1,9 +1,9 @@
 ## Cytometry In R
 
-Location: Baltimore, Maryland, USA
+Location: Oberschlesien
 
-My Favorite Fluorophore/Metal-Isotope: Spark Blue 550
+My Favorite Fluorophore/Metal-Isotope: Sraken Pierdaken 2137
 
-Previous Coding Experience: Repeatedly Calling IT
+Previous Coding Experience: Nic niy umia
 
-What I Hope to Get From This Course: A faster way to match FlowSOM clusters to their likely cell type.
+What I Hope to Get From This Course: Co bych szafnōł tyn Magisterarbajt
